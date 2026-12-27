@@ -1,0 +1,24 @@
+Row 5: artist -> "taylor swift"
+Row 23: artist -> "TAYLOR SWIFT"
+Row 35: artist -> " Taylor Swift "
+Row 39: artist -> "taylor swift"
+Row 40: artist -> "TAYLOR SWIFT"
+Row 61: artist -> " Taylor Swift "
+Row 68: artist -> "taylor swift"
+Row 71: artist -> "TAYLOR SWIFT"
+Row 85: artist -> " Taylor Swift "
+Row 49: artist -> "the weeknd "
+Row 57: artist -> "the weeknd "
+Row 166: artist -> "the weeknd "
+Row 177: artist -> "the weeknd "
+Row 93: danceability_% 74 -> 740
+Row 96: danceability_% 53 -> 530
+Row 101: danceability_% 62 -> 620
+Row 204: danceability_% 75 -> 750
+Row 419: danceability_% 47 -> 470
+Row 424: danceability_% 64 -> 640
+Row 625: danceability_% 42 -> 420
+Row 669: danceability_% 67 -> 670
+Row 736: danceability_% 68 -> 680
+Row 818: danceability_% 86 -> 860
+Appended exact duplicates of original rows: 185, 360, 391, 431, 433, 438, 480, 526, 617, 744, 785, 879

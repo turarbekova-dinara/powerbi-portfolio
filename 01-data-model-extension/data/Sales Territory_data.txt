@@ -1,0 +1,12 @@
+SalesTerritoryKey\Region\Country\Group
+1\Almaty\Kazakhstan\Central Asia
+2\Astana\\Central Asia
+3\Central Kazakhstan\\Central Asia
+4\West Kazakhstan\\Central Asia
+5\South Kazakhstan\\Central Asia
+6\Uzbekistan\Uzbekistan\Central Asia
+7\Kyrgyzstan\Kyrgyzstan\CIS
+8\Tajikistan\Tajikistan\CIS
+10\Russia\Russia\CIS
+9\Turkmenistan\Turkmenistan\International
+11\Corporate HQ\Corporate HQ\Corporate HQ

@@ -1,4 +1,4 @@
-# 03 — DAX & Sales Performance
+# 03 - DAX & Sales Performance
 
 Time intelligence, filter context and calculated columns on the same retail model, plus a one-page sales dashboard.
 
@@ -18,8 +18,8 @@ Time intelligence, filter context and calculated columns on the same retail mode
 | Category Rank | `RANKX(ALL(Category), [Total Revenue])` |
 
 ## Task 3: Calculated columns
-- **Customer_data:** Age, Age Group (Under 35, 35–44, 45–54, 55–64, 65+)
-- **Product_data:** Unit Margin % = (List Price − Standard Cost) / List Price, Margin Level (Low < 40%, Medium 40–50%, High ≥ 50%)
+- **Customer_data:** Age, Age Group (Under 35, 35-44, 45-54, 55-64, 65+)
+- **Product_data:** Unit Margin % = (List Price − Standard Cost) / List Price, Margin Level (Low < 40%, Medium 40-50%, High ≥ 50%)
 
 ## "Think" questions, short answers
 - **Is it fair to compare full-year 2019 with 2020?** No. Sales data ends on 15 June 2020, so the year-level YoY (−43%) is misleading. Comparing *Sales YTD* with *Sales YTD PY* covers the same days of the year: June 2020 YTD 11.76bn vs June 2019 YTD 7.44bn, about +58%.

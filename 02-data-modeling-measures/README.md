@@ -1,4 +1,4 @@
-# 02 — Data Modeling, Reports & Measures
+# 02 - Data Modeling, Reports & Measures
 
 Continues the Assignment 1 model with updated store and customer files.
 
@@ -39,7 +39,7 @@ Both return the same result when the denominator is valid. When the denominator 
 
 ## Notes on the data
 - **Country slicer:** in `Sales Territory_data`, four Kazakhstan regions (Astana, Central, West and South Kazakhstan) have an empty Country value. In the Sales Overview screenshot the slicer has this blank value selected, so the cards show only those four regions (23bn ₸ instead of 53bn ₸ in total).
-- **Sales plan scale:** the course sales plan (about 1.1bn ₸ for 2017–2020) is far smaller than actual sales (about 53bn ₸). The plan also changes scale between years: about 909M ₸ in 2017 and about 91M ₸ in 2018. Sales Plan Achievement % therefore shows values in the thousands of percent. This comes from the source data, not from the DAX.
+- **Sales plan scale:** the course sales plan (about 1.1bn ₸ for 2017-2020) is far smaller than actual sales (about 53bn ₸). The plan also changes scale between years: about 909M ₸ in 2017 and about 91M ₸ in 2018. Sales Plan Achievement % therefore shows values in the thousands of percent. This comes from the source data, not from the DAX.
 
 ## Files
 - `Assignment2_Data_Modeling_Measures.pbix`

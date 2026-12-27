@@ -1,4 +1,4 @@
-# 04 — Report Design
+# 04 - Report Design
 
 Turning the store data model and measures into a clean, interactive **4-page management report**.
 

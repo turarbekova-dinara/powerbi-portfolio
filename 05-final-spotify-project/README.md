@@ -1,4 +1,4 @@
-# 05 — Final Project: What Makes a Spotify Hit? 🎧
+# 05 - Final Project: What Makes a Spotify Hit? 🎧
 
 An interactive Power BI report built on the **Most Streamed Spotify Songs 2023** dataset ([Kaggle](https://www.kaggle.com/datasets/nelgiriyewithana/top-spotify-songs-2023), 953 songs, 24 columns). The report looks at whether hits are driven by how a song sounds, or by where and how it is released.
 

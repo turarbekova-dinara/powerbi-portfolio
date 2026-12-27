@@ -1,4 +1,4 @@
-# Power BI Portfolio — Dinara Turarbekova
+# Power BI Portfolio - Dinara Turarbekova
 
 Power BI coursework from **"Power BI: Business Analysis" (Fall 2026, KBTU)**: four assignments built on one retail data model, plus a final project on Spotify streaming data.
 
